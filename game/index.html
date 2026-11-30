@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duel Dua Warna — Game Duel 2 Pemain</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="arena" width="1280" height="720" aria-label="Arena duel dua pemain"></canvas>
+  <section id="hud" aria-hidden="true">
+    <div class="fighter-hud left">
+      <div class="name" id="name-p1">MERAH</div>
+      <div class="bar"><div class="fill" id="hp-p1"></div></div>
+      <div class="meter"><div class="meter-fill" id="meter-p1"></div></div>
+      <div class="rounds" id="rounds-p1"></div>
+    </div>
+    <div class="timer-box">
+      <div id="timer">99</div>
+      <div id="round-label">RONDE 1</div>
+    </div>
+    <div class="fighter-hud right">
+      <div class="name" id="name-p2">BIRU</div>
+      <div class="bar"><div class="fill" id="hp-p2"></div></div>
+      <div class="meter"><div class="meter-fill" id="meter-p2"></div></div>
+      <div class="rounds" id="rounds-p2"></div>
+    </div>
+  </section>
+  <div id="banner" aria-live="polite"></div>
+  <section id="title-screen">
+    <h1>Duel Dua Warna</h1>
+    <p>Duel 2 pemain di satu keyboard — menangkan 2 dari 3 ronde.</p>
+    <div class="controls">
+      <p><strong>Pemain 1 (Merah):</strong> A/D gerak · W lompat · S blokir · F tinju · G tendang · H spesial</p>
+      <p><strong>Pemain 2 (Biru):</strong> ←/→ gerak · ↑ lompat · ↓ blokir · K tinju · L tendang · ; spesial</p>
+      <p>Tekan <strong>1</strong> untuk mode 1 pemain lawan AI, <strong>2</strong> untuk 2 pemain. Tekan tombol gerak untuk mulai.</p>
+    </div>
+  </section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
